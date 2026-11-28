@@ -25,4 +25,4 @@ jobs:
         uses: ludeeus/action-require-labels@be19cd7f04c6fad46a85336f9e9cebdf961807bb # 2.0.0
         with:
           labels: >-
-            New default repository, renamed-repositories, remove-repositories, enhancement
+            New default repository, renamed-repositories, remove-repositories, enhancement, pr: dependency-update
