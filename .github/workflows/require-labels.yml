@@ -11,8 +11,8 @@ on:
       - unlabeled
 
 concurrency:
-  group: require-labels-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions: {}
 
