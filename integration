@@ -4217,6 +4217,7 @@
   "PacmanForever/meteocat_community_edition",
   "PacmanForever/simple_device_creator",
   "PacmanForever/switchflow_controller",
+  "PacmanForever/weewx_mqtt_device",
   "pacorola/Atmoce_battery_HA",
   "pafernanr/homeassistant-4heatlite",
   "pail23/stiebel_eltron_isg_component",
