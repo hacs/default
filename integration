@@ -5400,6 +5400,7 @@
   "syssi/xiaomi_fan",
   "syssi/xiaomi_raw",
   "syssi/xiaomiplug",
+  "systemedomotiqueresilient/ha-entity-brief",
   "Sythos/Classeviva-Dashboard",
   "szbence7/ha-budapest-departures",
   "szbence7/ha-london-dotmatrix",
