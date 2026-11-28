@@ -4451,6 +4451,7 @@
   "power80it/ha-didup",
   "powerassistant/ha-siemens-sentron",
   "Powerbaas/powerbaas-ha",
+  "PowerMeter-company/homeassistant-integration",
   "ppaglier/voltalis-homeassistant",
   "pqrs/ha-mareas-ihm",
   "pquandel2-alt/homeintent",
