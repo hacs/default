@@ -5603,7 +5603,7 @@
   "TimoFriedri/ha-cfos-powerbrain-modbus",
   "TimoJJ/ha-monolith-htp1",
   "TimoPtr/ha_eauidf",
-  "timosec/Satel-BeWave-Virtual-IP-Device",
+  "timosec/BeWave",
   "timoverwoest/ha-grib-weather-overlay",
   "TimSoethout/goodwe-sems-home-assistant",
   "timstallmann/home-assistant-wevolor",
