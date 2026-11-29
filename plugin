@@ -538,6 +538,7 @@
   "jesmak/map-timeline-card",
   "jesmak/mower-status-card",
   "jesmak/room-lights-card",
+  "jesmak/state-time-card",
   "jesmak/steam-card-compact",
   "jesmak/updates-card",
   "jesmak/wud-queue-card",
