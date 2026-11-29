@@ -790,6 +790,7 @@
   "brevans/ha-eweather",
   "brewmarsh/meraki-homeassistant",
   "brezlord/hass-waterco-electrochlor",
+  "brGrCH/tc002-control-center",
   "brianegge/ha-upgrade-advisor",
   "brianegge/homeassistant-magewell",
   "brianegge/homeassistant-netgear-poe",
