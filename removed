@@ -3225,5 +3225,11 @@
     "reason": "Deprecated and archived by the owner; superseded by LightwaveSmartHome/homeassistant-lightwave-smart",
     "removal_type": "remove",
     "link": "https://github.com/LightwaveSmartHome/homeassistant-lightwave-smart/blob/master/docs/migrating-from-lightwave2.md"
+  },
+  {
+    "repository": "jampez77/Evri",
+    "reason": "No activity in the repository since October 2024; replaced by ha-parcel-integrations/ha-evri",
+    "removal_type": "remove",
+    "link": "https://github.com/hacs/default/pull/12164"
   }
 ]
