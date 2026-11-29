@@ -585,6 +585,7 @@
   "JUDESTRAHM/activity-feed-card",
   "JUDESTRAHM/lovelace-board-monitor-card",
   "JUDESTRAHM/lovelace-camera-wall-card",
+  "JUDESTRAHM/lovelace-card-gate",
   "JUDESTRAHM/lovelace-desk-height-card",
   "JUDESTRAHM/lovelace-energy-wheel-card",
   "JUDESTRAHM/lovelace-entity-panel-card",
