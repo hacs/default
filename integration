@@ -2737,6 +2737,7 @@
   "jesmak/fingrid",
   "jesmak/finnish_airspace",
   "jesmak/fmi",
+  "jesmak/resmed_myair_sleep",
   "jesmak/syke_hydrology",
   "jesmak/thl",
   "jesperhardyson/sopor-home-assistant",
