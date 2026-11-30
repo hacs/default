@@ -3485,6 +3485,7 @@
   "mannotfood/healthsync",
   "manos/HomeAssistant-Lippert-OneControl-Integration",
   "Manschitz/brunner-eas-integration",
+  "mapit-iot/home-assistant-mapit",
   "marc-schieferdecker/ev_charge_log",
   "marccatalano/ha-powerpanel-cloud",
   "marcelhoffs/ha-limburg-net",
