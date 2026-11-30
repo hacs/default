@@ -986,6 +986,7 @@
   "ChristophBellmann/ha-radar-occupancy",
   "ChristopherJacob/ha-countrymod-ac",
   "ChristophKomenda/pironman5-homeassistant-container",
+  "ChristophKomenda/powerline2mqtt",
   "ChrisTracy/clickpi_garage_door",
   "Chuffnugget/volcano_integration",
   "CircuitSetup/CircuitSetup-Energy-Analyzer",
