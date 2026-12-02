@@ -5454,6 +5454,7 @@
   "syssi/xiaomi_raw",
   "syssi/xiaomiplug",
   "systemedomotiqueresilient/ha-entity-brief",
+  "systemedomotiqueresilient/ha-sentinel-report",
   "Sythos/Classeviva-Dashboard",
   "szbence7/ha-budapest-departures",
   "szbence7/ha-london-dotmatrix",
