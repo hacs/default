@@ -1708,6 +1708,7 @@
   "ElektroBeckhoff/ha-twincat-iot-communicator",
   "elenium3/ha-triki",
   "eliaslecomte/ecopower-dynamic-prices",
+  "eliaslecomte/homeassistant-indevolt-modbus",
   "eliaslecomte/homeassistant-sanutal-air",
   "eliaslecomte/meetnet-vlaamse-banken",
   "eliasweingaertner/epever-ble",
