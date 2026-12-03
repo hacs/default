@@ -1132,6 +1132,7 @@
   "crnjan/regoheatpump-ha",
   "Croustipate/winnes_gps_ha_integration",
   "crryp/joulo-ha",
+  "crug80/idealclima-ha",
   "cruzpazv/litter-cat-identifier",
   "cruzpazv/uahpet-homeassistant",
   "cryptotomte/ev-charging-manager",
