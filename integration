@@ -4262,6 +4262,7 @@
   "PacmanForever/switchflow_controller",
   "PacmanForever/weewx_mqtt_device",
   "pacorola/Atmoce_battery_HA",
+  "padok/ha-tile-cache",
   "pafernanr/homeassistant-4heatlite",
   "paganl/ha-multisplit",
   "pail23/stiebel_eltron_isg_component",
