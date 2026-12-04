@@ -1705,6 +1705,7 @@
   "electrification-bus/span-hass",
   "ElectroAttacks/lametric-hass-local",
   "ElectroceanTech/HomeAssistant",
+  "Elecway001/home-assistant-elecway",
   "ElektroBeckhoff/ha-twincat-iot-communicator",
   "elenium3/ha-triki",
   "eliaslecomte/ecopower-dynamic-prices",
