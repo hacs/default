@@ -165,6 +165,7 @@
   "akoonet-homeassistant/edilkamin_control",
   "akoonet-homeassistant/freebox_pvr",
   "akoonet-homeassistant/lights_simulator",
+  "akoonet-homeassistant/messes-info",
   "akoonet-homeassistant/protocole_alarme",
   "akoonet-homeassistant/volets_intelligents",
   "akosin/airversa-ha",
