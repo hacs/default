@@ -5000,6 +5000,7 @@
   "seanharsh/HA-DelOH-Refuse-Schedule",
   "seanmccabe/bgg-sync",
   "seanmoro/ha-chasing-pool",
+  "seb5594/hass-action_eu_discounter-integration",
   "seb5594/hass-car_tires_season-integration",
   "seb5594/hass-cigarette_vending_finder-integration",
   "seb5594/hass-config_entry_panel-integration",
