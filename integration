@@ -4445,6 +4445,7 @@
   "pixelit-project/ha-pixelit",
   "Pjarbit/dashboard-holiday-popups",
   "Pjarbit/ha-advanced-group-sensor",
+  "Pjarbit/ha-lotto-tracker-us",
   "Pjarbit/home-assistant-combined-notification-integration",
   "pjordanandrsn/ha-generac",
   "pkarimov/jukeaudio_ha",
