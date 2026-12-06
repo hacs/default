@@ -5562,6 +5562,7 @@
   "thestealth131205/HA-Lethe",
   "thestealth131205/HA-SmartHeatingPlaner",
   "TheThinkingHome/device_sentinel",
+  "TheThinkingHome/latency_sentinel",
   "thetic/hass-consumable-tracker",
   "thetic/hass-mytpu",
   "theundefined/enea-outages-ha",
