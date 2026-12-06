@@ -1832,6 +1832,7 @@
   "F30onAir/ha-heating-prices",
   "faanskit/ha-esolar",
   "Fab29-690/ha-shutter-captain",
+  "Fab29-690/heating-captain",
   "FabianWeyerstall/ha-haushaltsbuch",
   "fabilau/hass_smart_offset_thermostat",
   "fabio-garavini/ha-openai-whisper-stt-api",
