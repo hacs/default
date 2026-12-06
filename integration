@@ -3486,6 +3486,7 @@
   "manos/HomeAssistant-Lippert-OneControl-Integration",
   "Manschitz/brunner-eas-integration",
   "marc-schieferdecker/ev_charge_log",
+  "marc3k18/ha-tuya-lock-ble",
   "marccatalano/ha-powerpanel-cloud",
   "marcelhoffs/ha-limburg-net",
   "marcelhoffs/ha-viessmann-vitoset-aqua",
