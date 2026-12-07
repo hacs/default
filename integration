@@ -2684,6 +2684,7 @@
   "JaviSoto/homeassistant-quilt",
   "jay0x/solar-inverter-cloud-bridge",
   "JayBlackedOut/hass-nhlapi",
+  "jaycollett/gabbwireless_mqtt",
   "jaycollett/OpenIRBlaster",
   "jaydeethree/Home-Assistant-weatherdotcom",
   "jayjojayson/hass-victron-vrm-api",
