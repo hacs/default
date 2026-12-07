@@ -3414,6 +3414,7 @@
   "maciej-or/hikvision_next",
   "macsatcom/totalkredit-ha",
   "MacSiem/ha-baby-tracker",
+  "MacSiem/ha-device-health",
   "MacSiem/ha-encoding-fixer",
   "MacSiem/ha-frigate-privacy",
   "MacSiem/ha-network-map",
