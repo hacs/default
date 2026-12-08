@@ -1772,6 +1772,7 @@
   "EndOfTheLine-HA/ring-camera-messages",
   "enecess/ha-enecess",
   "energiedaten-at/ha-energiedaten",
+  "EnergieDock/ha-wws",
   "energy-tracker/home-assistant-energy-tracker",
   "enes-oerdek/Home-Assistant-Helium-Integration",
   "engedics/ha-homekit-avahi-proxy",
