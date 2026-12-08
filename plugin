@@ -671,6 +671,7 @@
   "krissen/sixdegrees-card",
   "krleas/sky-gauge-card",
   "KroFR/car-leasing-ha-card",
+  "KroFR/environmental-ha-card",
   "KroFR/event-spotlight-ha-card",
   "KroFR/freebox-ha-card",
   "KroFR/ha-server-health-card",
