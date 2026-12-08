@@ -4729,6 +4729,7 @@
   "renaudallard/homeassistant_dnsdist",
   "renaudallard/homeassistant_eneco",
   "renaudallard/homeassistant_homeconnect",
+  "renaudallard/homeassistant_inbw",
   "renaudallard/homeassistant_letratag",
   "renaudallard/homeassistant_nespresso_smart",
   "renaudallard/homeassistant_philips_homeid",
