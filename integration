@@ -3966,6 +3966,7 @@
   "mvs90/sonos-follow-me",
   "MVtag/TapCocktail",
   "mweinelt/ha-prometheus-sensor",
+  "mwjsmith7/nexgen-iot-ha-bridge",
   "mwolter805/meshcore-ha-chat",
   "mxkissnr/glp-integration",
   "mxshmh/ha-metric",
