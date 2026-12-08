@@ -4446,6 +4446,7 @@
   "Pjarbit/dashboard-holiday-popups",
   "Pjarbit/ha-advanced-group-sensor",
   "Pjarbit/home-assistant-combined-notification-integration",
+  "pjolivon/ha-texasgasservice",
   "pjordanandrsn/ha-generac",
   "pkarimov/jukeaudio_ha",
   "pkasarda/ha-brink-modbus",
