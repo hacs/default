@@ -993,6 +993,7 @@
   "christofpichler/ha-solar-load-controller",
   "ChristophBellmann/ha-radar-occupancy",
   "ChristopherJacob/ha-countrymod-ac",
+  "ChristophKomenda/infrastructure-ha-monitor",
   "ChristophKomenda/pironman5-homeassistant-container",
   "ChrisTracy/clickpi_garage_door",
   "Chuffnugget/volcano_integration",
