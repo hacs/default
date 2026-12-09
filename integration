@@ -718,6 +718,7 @@
   "BJReplay/EPA_AirQuality_HA",
   "BJReplay/ha-solcast-solar",
   "bjrnptrsn/climate_group_helper",
+  "bjrnptrsn/goe-api-v1",
   "bjrnptrsn/twilight",
   "bjudson1/ha-spoton",
   "bkanuka/ha-run-chicken",
