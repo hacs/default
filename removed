@@ -3291,5 +3291,11 @@
     "reason": "No activity in the repository since October 2024; replaced by ha-parcel-integrations/ha-evri",
     "removal_type": "remove",
     "link": "https://github.com/hacs/default/pull/12164"
+  },
+  {
+    "repository": "x1marc/homeassistant-judo-idos",
+    "reason": "Replaced by x1marc/homeassistant-judo-idos-local (local, no cloud), requested by the author",
+    "removal_type": "remove",
+    "link": "https://github.com/x1marc/homeassistant-judo-idos-local"
   }
 ]
