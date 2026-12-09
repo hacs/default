@@ -751,6 +751,7 @@
   "boiler4/ha-torrserver",
   "BoilerController/boiler-controller-ha",
   "bonello78/home-flow-explorer",
+  "bontiv/vtherm_dashboard",
   "BookCatKid/home-assistant-flume-ng",
   "BookCatKid/popur-s7-ha",
   "boonstraworks/homeassistant-112hier",
