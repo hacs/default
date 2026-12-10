@@ -1460,6 +1460,7 @@
   "DigitalIQ/presence-planner",
   "DigitallyRefined/ha-cloudflare-speed-test",
   "DigitallyRefined/ha-hwmon_temp",
+  "dillwishlist/ha-mikucare",
   "dim4k/ha-naolib",
   "dimac-h/Home-Assistant-Notes",
   "dimagoltsman/ha-proof-dashcam-integration",
