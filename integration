@@ -2728,6 +2728,7 @@
   "jcgoette/baby_buddy_homeassistant",
   "jcortizronda/ebroAuto_homeAssistant",
   "jcwillox/hass-auto-backup",
+  "jdeixi/ha-byd-hvs-hvm-logger-integration",
   "jdejaegh/irm-kmi-ha",
   "jdntortosa/fermax-wayfi-ha",
   "jdolieslager/ha-budget-thuis",
