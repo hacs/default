@@ -5796,6 +5796,7 @@
   "tuckshoprn/waterlevel_ie",
   "tumik/ha-nibe-service-usb",
   "tunfie/home-assistant-aruba-instant-local",
+  "Turavien/dwd_rainradar",
   "turbokongen/hass-AMS",
   "turbulator/pandora-cas",
   "tuxuser/abfallapi_jumomind_ha",
@@ -6211,5 +6212,4 @@
   "Zwer2k/ha-tigo-rs485",
   "Zwer2k/sunflow",
   "zzdota/ha-owon"
-  "Turavien/dwd_rainradar"
 ]
