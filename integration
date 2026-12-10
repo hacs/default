@@ -123,6 +123,7 @@
   "aesoftsolutions/Home-Assistant-custom-components-GTT",
   "Aetf/hass-hackrf-proxy",
   "aevans0001/ha-intermatic-connect",
+  "aewnor/ha-casa-plano",
   "aex351/home-assistant-neerslag-app",
   "agapovmax/ha-energomera-ble",
   "agentcny/ha-oebb",
