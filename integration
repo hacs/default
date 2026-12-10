@@ -3456,6 +3456,7 @@
   "MacSiem/ha-frigate-privacy",
   "MacSiem/ha-network-map",
   "MacSiem/ha-sentence-manager",
+  "MacSiem/ha-storage-monitor",
   "MacSiem/ha-tools-email-integration",
   "MacSiem/ha-vacuum-water-monitor",
   "macuistin/ha-utility-tariffs",
