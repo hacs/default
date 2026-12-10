@@ -5291,6 +5291,7 @@
   "sockless-coding/senz-wifi",
   "SocrateMobile/Domolink-Alarm",
   "SocrateMobile/Domolink-BackUp",
+  "SocrateMobile/DomoLink-KeepActive",
   "SocrateMobile/DomoLink-Mistral",
   "SocrateMobile/Domolink-News",
   "SocrateMobile/DomoLink-Planification",
