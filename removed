@@ -3291,5 +3291,11 @@
     "reason": "No activity in the repository since October 2024; replaced by ha-parcel-integrations/ha-evri",
     "removal_type": "remove",
     "link": "https://github.com/hacs/default/pull/12164"
+  },
+  {
+    "repository": "RomRider/apexcharts-card",
+    "reason": "Archived, maintained fork at darek-margas/apexcharts-card",
+    "removal_type": "replaced",
+    "link": "https://github.com/darek-margas/apexcharts-card"
   }
 ]
