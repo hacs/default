@@ -3996,6 +3996,7 @@
   "mtheli/isdt_air_ble",
   "mtheli/philips_shaver",
   "mtheli/philips_sonicare_ble",
+  "mtoensing/ha-enet-mobile-gate",
   "mtrab/danfoss_ally",
   "mtrab/energidataservice",
   "MTrab/landroid_cloud",
