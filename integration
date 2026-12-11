@@ -997,6 +997,7 @@
   "christofpichler/ha-solar-load-controller",
   "ChristophBellmann/ha-radar-occupancy",
   "ChristopherJacob/ha-countrymod-ac",
+  "ChristophKomenda/linux-dnat-bridge",
   "ChristophKomenda/pironman5-homeassistant-container",
   "ChristophKomenda/powerline2mqtt",
   "ChrisTracy/clickpi_garage_door",
