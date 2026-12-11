@@ -3182,6 +3182,7 @@
   "Knifa/led-matrix-zmq-hass",
   "knirzinger/hargassner-ha",
   "knudsvik/energyscore",
+  "kobifel/feldman-smart",
   "koconnorgit/ha-amazon-order-status",
   "kodi1/darksky_m",
   "kodi1/esp_wd",
