@@ -1133,6 +1133,7 @@
   "CountTogether/home-assistant-integration",
   "cowboyrushforth/home-assistant-molekule",
   "cozify/han-home-assistant",
+  "cpiekacz/ha-temperature-scheduler",
   "cqrt/dual_logic_thermostat",
   "crackers81/battery-lifetime",
   "craibo/ha-red-energy-au",
