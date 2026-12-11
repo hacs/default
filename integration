@@ -5665,6 +5665,7 @@
   "thecode/ha-onewire-sysbus",
   "thecode/ha-rpi_gpio",
   "TheDave94/airwatch",
+  "TheDave94/ha-proton-backup",
   "TheDave94/pollenwatch",
   "thedeemling/hass-energa-my-meter",
   "thefunkygibbon/eafm-enhanced",
