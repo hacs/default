@@ -5333,6 +5333,7 @@
   "SolarBuffer/solarbuffer-beursprijzen",
   "SolarBuffer/solarbuffer-homeassistant",
   "solarcube-io/solar-cube-integration",
+  "solariance/ha-solariance",
   "solars-systems/tcl_heat_pump",
   "solarssk/ztm_warsaw",
   "solentlabs/cable_modem_monitor",
