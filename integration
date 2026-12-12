@@ -3748,6 +3748,7 @@
   "mb26-dev/ha-backplane",
   "mb26-dev/ha-kurir",
   "mb26-dev/ha-magmarium",
+  "mb26-dev/ha-mosquito-watch",
   "mb26-dev/ha-orbitarium",
   "mb26-dev/ha-powerbill-forecast",
   "mb26-dev/ha-sea-state",
