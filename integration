@@ -4826,6 +4826,7 @@
   "rhizomatics/appliance_autonotify",
   "rhizomatics/autoarm",
   "rhizomatics/camera_autonotify",
+  "rhizomatics/homeassistant-repl",
   "rhizomatics/remote_logger",
   "rhizomatics/supernotify",
   "rhshourav/hass-peekesp",
