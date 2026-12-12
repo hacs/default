@@ -1114,6 +1114,7 @@
   "ConceptAgent/homeassistant-chargebig",
   "CoNetworked/kinekt-home-assistant",
   "Connect-and-Exchange/radiatorbalans-HACS",
+  "ConnectedVan/ha-teltonika-rutos-manager",
   "Connectlife-LLC/HomeAssistantPlugin",
   "connectmq/connectmq-homeassistant",
   "connorgallopo/leslies-pool",
