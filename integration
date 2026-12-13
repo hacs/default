@@ -2916,6 +2916,7 @@
   "johnbr/ha-tesla-fleet-telemetry",
   "johnbr/ha-teslamate-cards",
   "johnbr/mlb-live-scoreboard",
+  "johncgn/openairlog-ha",
   "johnf/actron-air-esphome",
   "johnfromul/membantu_leelo",
   "johnfromul/terma_moa_blue",
