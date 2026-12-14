@@ -6119,6 +6119,7 @@
   "werthdavid/homeassistant-pulsatrix-local-mqtt",
   "WFLM/ha-fiio-btr5-usb-dac-remote",
   "wheeller123/Tineco-Integration",
+  "Wheemer/ha-xsense",
   "Wheemer/lepro-cloud",
   "Wheemer/tuya-recordings",
   "which-newton/ha-rpi5-fan",
