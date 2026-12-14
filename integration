@@ -5823,6 +5823,7 @@
   "timoa/ha-remi",
   "TimoFriedri/ha-cfos-powerbrain-modbus",
   "TimoJJ/ha-monolith-htp1",
+  "timonbruns/Behringer-X32",
   "TimoPtr/ha_eauidf",
   "timosec/BeWave",
   "timoverwoest/ha-grib-weather-overlay",
