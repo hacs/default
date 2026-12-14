@@ -1018,6 +1018,7 @@
   "christofpichler/ha-solar-load-controller",
   "ChristophBellmann/ha-radar-occupancy",
   "ChristopherJacob/ha-countrymod-ac",
+  "ChristophKomenda/infrastructure-ha-monitor",
   "ChristophKomenda/pironman5-homeassistant-container",
   "ChristophKomenda/powerline2mqtt",
   "ChrisTracy/clickpi_garage_door",
