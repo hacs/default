@@ -4122,6 +4122,7 @@
   "muradjabir/ha-leco-electricity-bill",
   "muradjabir/ha-nwsdb-water-bill",
   "mutilator/Clockwork",
+  "mutilator/homeassistant-ifit",
   "mutilator/homeassistant-iqua-softener",
   "mutilator/homeassistant-zone-label-trigger",
   "mutlutekir/ha-vestel-toshiba-tv",
