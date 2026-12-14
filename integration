@@ -2202,6 +2202,7 @@
   "gjohansson-ST/attribute_as_sensor",
   "gjohansson-ST/response_as_sensor",
   "gjohansson-ST/sector",
+  "gjohansson-ST/weather_helper",
   "GKHerping/eloverblik-nordpool",
   "gleanlux/alertsys",
   "glenndehaan/homeassistant-disneyland-paris",
