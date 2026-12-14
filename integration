@@ -4186,6 +4186,7 @@
   "neural-tinker/aisle-flow",
   "never-dry/NeverDry",
   "Nevercold/ha-hetzner-dns",
+  "Nevercold/ha-hetzner-object-storage",
   "nexhome-org/nexhome-homeassistant-component",
   "nextcode4u/Nightwave-UI---Home-Assistant",
   "nextmx/aretrend-ha",
