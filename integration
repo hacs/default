@@ -5942,6 +5942,7 @@
   "twrecked/hass-aarlo",
   "twrecked/hass-momentary",
   "twrecked/hass-virtual",
+  "txtmode/ha-aws-s3-backup",
   "tybritten/ical-sensor-homeassistant",
   "Tycho-MEC/apc-pdu",
   "tykeal/homeassistant-local-akuvox",
