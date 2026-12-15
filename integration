@@ -568,7 +568,6 @@
   "Bankaifan/ha-luxtronik-shi",
   "banter240/hdg_bavaria_homeassistant",
   "banter240/tado_hijack",
-  "baracudaz/fenix_tft",
   "baracudaz/ssd-ims",
   "baracudaz/sse-ezona",
   "baranyit/bosch-compress6000-ha",
@@ -1427,6 +1426,7 @@
   "decorteq/ha-planika-fireplace",
   "DECTYR/ha-integration",
   "dedalodaelus/home-assistant-allpowers-ble",
+  "Deddo84/snapshot-inbox",
   "deekay2153/arcane-screen",
   "DeerMaximum/QR-Code-Generator",
   "DeerMaximum/Technische-Alternative-CMI",
@@ -1963,6 +1963,7 @@
   "felixvanoost/ha-carma-direct-consumption",
   "felldo/hass-iconhub",
   "fenggewl/soyo-home-assistant",
+  "fenix-group-cz/fenix-control",
   "Feramance/malta-met-office",
   "fergie/ha_gude_pdu",
   "FernandoZueet/messages_store",
@@ -6465,5 +6466,6 @@
   "Zwer2k/ha-pca301",
   "Zwer2k/ha-tigo-rs485",
   "Zwer2k/sunflow",
+  "ZYong9908/ha-lan-phone-presence",
   "zzdota/ha-owon"
 ]
