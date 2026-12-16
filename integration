@@ -1355,6 +1355,7 @@
   "darek-margas/ha-pvoutput-uploader",
   "darek-margas/wattledger",
   "darek-margas/wifi-association-presence",
+  "darenshaw/ha-clearview-integration",
   "Daring-Designs/meshtastic-ui-ha",
   "darinlarimore/neewer-ble-homeassistant",
   "darius1907/ha_vmc_helty_flow",
