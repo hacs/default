@@ -1159,6 +1159,7 @@
   "corporategoth/ha-powerpetdoor",
   "corradoignoti/ha-crosspoint",
   "Corsw/homeassistant-generic-hygrostat",
+  "coryjett/ha-agentgateway",
   "costajohnt/ha-halo-bassinest",
   "cothal/ha-daikin-control",
   "CountTogether/home-assistant-integration",
