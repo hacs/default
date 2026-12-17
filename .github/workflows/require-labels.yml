@@ -1,0 +1,28 @@
+name: Require Pull Request Labels
+
+on:
+  pull_request:
+    branches:
+      - master
+    types:
+      - synchronize
+      - opened
+      - labeled
+      - unlabeled
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  require-label:
+    name: Require Pull Request labels
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the labels
+        uses: ludeeus/action-require-labels@be19cd7f04c6fad46a85336f9e9cebdf961807bb # 2.0.0
+        with:
+          labels: >-
+            New default repository, renamed-repositories, remove-repositories, enhancement, pr: dependency-update
