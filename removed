@@ -3291,5 +3291,11 @@
     "reason": "No activity in the repository since October 2024; replaced by ha-parcel-integrations/ha-evri",
     "removal_type": "remove",
     "link": "https://github.com/hacs/default/pull/12164"
+  },
+  {
+    "repository": "IoTFenster/MySmartWindow",
+    "reason": "No longer maintained; replaced by mysmartwindow-official/mysmartwindow-homeassistant",
+    "removal_type": "replaced",
+    "link": "https://github.com/hacs/default/pull/15363"
   }
 ]
