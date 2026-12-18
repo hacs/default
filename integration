@@ -5954,6 +5954,7 @@
   "tcarney/ha-chore-calendar",
   "tcarwash/home-assistant_noaa-space-weather",
   "tcl-eaglelab/tcl-smart-home-homeassistant",
+  "TCzerny/ha-modbus-manager",
   "tdjones/ha-mentat",
   "tdragon/reef-pi-hass-custom",
   "tech2urdoor/ha-hidrate-spark",
