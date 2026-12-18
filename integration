@@ -2946,6 +2946,7 @@
   "jellespijker/home-assistant-ultimaker",
   "Jellyfin-PG/JellyEmu-HomeAssistant-Plugin",
   "jelmer/homeassistant-intervalsicu",
+  "jelmer/homeassistant-simyo",
   "jelmer/homeassistant-switch2",
   "jelmer/homeassistant-thameswater",
   "jelmer/homeassistant-wayfare",
