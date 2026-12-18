@@ -274,6 +274,7 @@
   "AlphaLima/ha-device-inventory",
   "AlphaLima/ha-drive-energy-doc",
   "AlphaLima/ha-entity-inventory",
+  "AlphaLima/ha-ev-home-charging",
   "alphasixtyfive/flick-panel-home-assistant",
   "alphasixtyfive/flick-tv-home-assistant",
   "alphazulu/ufanet-intercom-home-assistant",
