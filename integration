@@ -4280,6 +4280,7 @@
   "muradjabir/ha-ceb-electricity-bill",
   "muradjabir/ha-leco-electricity-bill",
   "muradjabir/ha-nwsdb-water-bill",
+  "murianwind/custom_calendar",
   "mutilator/Clockwork",
   "mutilator/homeassistant-iqua-softener",
   "mutilator/homeassistant-zone-label-trigger",
