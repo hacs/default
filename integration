@@ -1044,6 +1044,7 @@
   "ChristophBellmann/ha-radar-occupancy",
   "ChristopherJacob/ha-countrymod-ac",
   "ChristophKomenda/bitcoin-pi-node",
+  "ChristophKomenda/linux-dnat-bridge",
   "ChristophKomenda/pironman5-homeassistant-container",
   "ChristophKomenda/powerline2mqtt",
   "ChristophKomenda/windows2mqtt",
