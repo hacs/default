@@ -3291,5 +3291,11 @@
     "reason": "No activity in the repository since October 2024; replaced by ha-parcel-integrations/ha-evri",
     "removal_type": "remove",
     "link": "https://github.com/hacs/default/pull/12164"
+  },
+  {
+    "link": "https://github.com/hacs/default/pull/13273",
+    "reason": "Repository deleted by owner, integrations moved to dedicated repos.",
+    "removal_type": "default",
+    "repository": "liujun1223/custom_components"
   }
 ]
