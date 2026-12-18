@@ -873,6 +873,7 @@
   "matanmesika/kuni-device-card",
   "matanmesika/raspberry-pi-card",
   "matanmesika/smart-lock-card",
+  "matanmesika/switcher-boiler-control-card",
   "matanmesika/water-valve-card",
   "matanmesika/xpeng-vehicle-card",
   "mathewgreen/power-flow-live",
