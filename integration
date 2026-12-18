@@ -4477,6 +4477,7 @@
   "olli-dot-dev/ha-area-manager",
   "olli-dot-dev/ha-automation-monitor",
   "olli-dot-dev/ha-schoolboost",
+  "olli-dot-dev/ha-vacuum-room-queue",
   "olliemaller/ha-protege-wx",
   "ollisulopuisto/voice-logs",
   "OlliTheDarkness2020/HA--Custom_Multi_Func",
