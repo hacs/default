@@ -2639,6 +2639,7 @@
   "HrGaertner/HA-vent-optimization",
   "hruba202/p4-doorbell",
   "hsakoh/ha-switchbot-kvs-camera",
+  "hSATAC/ha-artmatrix",
   "hsk-dk/home-assistant-thermex",
   "hsolgaard/lighting-manager",
   "hsolgaard/zha-bindings-manager-integration",
