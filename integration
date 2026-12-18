@@ -3456,6 +3456,7 @@
   "krozgrov/ha-nest-yale-integration",
   "krozgrov/ha-omlet-integration",
   "kryptt/ha-zitadel-bridge",
+  "ksandig/hass-ledvance",
   "ksanislo/honda_generator",
   "ksanislo/senso4s_ble",
   "kschwar/ha-gira-tks-ip-gateway",
