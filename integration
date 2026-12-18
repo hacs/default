@@ -2527,6 +2527,7 @@
   "heidrickla/ha-agent-harness-performance-tracker",
   "heidrickla/ha-att-router-reboot",
   "heidrickla/ha-culligan-azure",
+  "heidrickla/ha-envisalink-field-programmer",
   "heidrickla/ha-github-inbox",
   "heidrickla/ha-glkvm",
   "heidrickla/ha-power-fingerprint",
