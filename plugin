@@ -285,6 +285,7 @@
   "djdevil/person-tracker-card",
   "DKAnord/nordpol-card",
   "dkwolf1/ha-tplink-card",
+  "dmatik/climate-tile-ext-card",
   "dmatik/switcher-boiler-card",
   "dmoo500/ha-swissweather-card",
   "dmptrluke/lovelace-column-sections",
