@@ -5833,6 +5833,7 @@
   "stockhausenj/ha-stt-parasail",
   "stockhausenj/ha-tts-parasail",
   "stoppegp/ha-dwd-precipitation-forecast",
+  "straplocked/ha-client",
   "StrausbergAutomationWorks/LiveTrackAircraft",
   "StrausbergAutomationWorks/LiveTrackCommuterRail",
   "StrausbergAutomationWorks/LiveTrackIntercityRail",
