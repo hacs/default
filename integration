@@ -1390,6 +1390,7 @@
   "DanStasiak/luftwaechter-ha",
   "danwoodsy/autel-maxicharger-ha",
   "danymexi/boxblip-home-assistant",
+  "daredoole/PatchPanel",
   "daredoole/RoomCall",
   "darek-margas/ha-pvoutput-uploader",
   "darek-margas/wattledger",
