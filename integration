@@ -4307,6 +4307,7 @@
   "MysteriousWolf/southpool-hass",
   "n-IA-hane/esphome-intercom",
   "n-schilling/ha-ble-floorplan",
+  "n-schilling/ha-data-pass",
   "n-schilling/ha-guest-access",
   "n-schilling/ha-network-plus",
   "n-schilling/ha-storybox-plus",
