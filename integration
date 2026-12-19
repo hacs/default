@@ -5483,6 +5483,7 @@
   "sfstar/hass-victron",
   "sftgunner/edinplus-integration",
   "sftgunner/heatmiseredge-integration",
+  "sftgunner/mitsubishi-ae200-integration",
   "sftsk/ha-boneco-smart",
   "SG-Charlie/Simple-Weight-Tracker",
   "sgielen/ha-ecohome",
