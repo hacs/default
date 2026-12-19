@@ -1225,6 +1225,7 @@
   "cryptotomte/ev-load-balancer",
   "CRZTFR/bindicator",
   "CRZTFR/pillpal",
+  "cslehel/home-assistant-pc-mole",
   "Csontikka/ha-mikrotik-extended",
   "Csontikka/ha-syncthing-extended",
   "Csontikka/ha-telink-manager",
