@@ -1888,6 +1888,7 @@
   "enes-oerdek/Home-Assistant-Helium-Integration",
   "engedics/ha-homekit-avahi-proxy",
   "engelsofta/engelsoft-activity",
+  "engelsofta/engelsoft-threadwatch",
   "engelsofta/ha-bepacom-bacnet",
   "engelsofta/nodarion",
   "engiadina/enet-bridge",
