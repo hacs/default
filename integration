@@ -3775,6 +3775,7 @@
   "manjotsc/ha-twilio_sms_ui",
   "mannotfood/healthsync",
   "manos/HomeAssistant-Lippert-OneControl-Integration",
+  "manudax/ha-domoticz-mqtt",
   "Manschitz/brunner-eas-integration",
   "Mantene/HA-Lorex-4k-Doorbell",
   "mapit-iot/home-assistant-mapit",
