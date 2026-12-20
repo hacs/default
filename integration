@@ -4442,6 +4442,7 @@
   "NinDTendo/homeassistant_gradual_volume_control",
   "NinDTendo/tobi",
   "Nino6689/hass-anycubic",
+  "Nino6689/hass-respool",
   "Nino6689/VisonicAlarm-for-Hassio",
   "nirae/ha-acova-timerprog",
   "NirBY/ha-cloud-quota-guard",
