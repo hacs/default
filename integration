@@ -1054,6 +1054,7 @@
   "christianvaes/homeassistant-ecoforest_modbus",
   "christofpichler/ha-solar-load-controller",
   "ChristophBellmann/ha-radar-occupancy",
+  "ChristophBellmann/ha-wake-word-collector",
   "ChristopherJacob/ha-countrymod-ac",
   "ChristophKomenda/bitcoin-pi-node",
   "ChristophKomenda/pironman5-homeassistant-container",
