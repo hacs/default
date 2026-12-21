@@ -2973,6 +2973,7 @@
   "jesmak/digitraffic_live",
   "jesmak/digitransit_live",
   "jesmak/euribor_rates",
+  "jesmak/ev_charge_planner",
   "jesmak/finavia_flights",
   "jesmak/fingrid",
   "jesmak/finnish_airspace",
