@@ -576,6 +576,7 @@
   "jesmak/map-feed-card",
   "jesmak/map-timeline-card",
   "jesmak/mower-status-card",
+  "jesmak/power-consumers-card",
   "jesmak/room-lights-card",
   "jesmak/state-time-card",
   "jesmak/steam-card-compact",
