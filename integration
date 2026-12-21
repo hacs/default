@@ -846,6 +846,7 @@
   "Brazen00/victron-evse-homeassistant",
   "brechtdb1/ha-plugchoice",
   "breed007/ha-fleetdm",
+  "breighard/ha-bbqube-ble",
   "Breina/idrac_power_monitor",
   "Breina/nad_controller",
   "Breina/PowerTagGateway",
