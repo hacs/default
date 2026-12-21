@@ -461,6 +461,7 @@
   "ardevd/ha-dimo",
   "arevindh/ha-tinxy-cloud",
   "arevindh/tinxylocal",
+  "argumbree/vasco_boost_modbus",
   "arifwn/homeassistant-whatspie-integration",
   "ArikShemesh/ha-simple-timer",
   "aritmeester/tennet_balance",
