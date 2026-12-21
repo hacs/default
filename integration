@@ -2392,6 +2392,7 @@
   "ha-china/cn_im_hub",
   "ha-china/heiman_home",
   "ha-china/virtual_devices",
+  "HA-Heating-Manager/ha-heating-manager",
   "ha-homelab/ha-desloc",
   "ha-parcel-integrations/ha-4px",
   "ha-parcel-integrations/ha-acs-courier",
