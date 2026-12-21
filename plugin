@@ -924,6 +924,7 @@
   "mimikm/Home-Calendar-Card",
   "mimikm/Home-Power-Flow-Card",
   "mimikm/Predbat-Card",
+  "mimikm/Teslemetry-Card",
   "MindFreeze/ha-sankey-chart",
   "miplatas/energy-heatmap-card",
   "mirkohd1999/gaskosten-manager",
