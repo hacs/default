@@ -1307,6 +1307,7 @@
   "cyrilcolinet/enki-integration-hass",
   "cyrilcolinet/eurevia-regate-rsmart-integration-hass",
   "cyroxx/ha-sachsen-pegel",
+  "czDalis/econet24-ha",
   "czechbol/hass-mcp",
   "d-lebed/ha-iconsole",
   "d-shmt/ha-opencloud-integration",
