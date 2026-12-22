@@ -936,6 +936,7 @@
   "callifo/fronius_modbus",
   "cameraui/homeassistant-integration",
   "cameronengineer/ha-garmin-personal",
+  "camly-ai/ha-camly",
   "candrea77/ha-besmart",
   "Cangos655/dynamic-tariff-check",
   "Cangos655/itrend-player-homeassistant",
