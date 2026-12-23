@@ -6094,6 +6094,7 @@
   "tiehfood/ha-festool-connected",
   "tiehfood/ha-miele-at-lan",
   "tiehfood/ha-stihl-connected",
+  "tiempo-software/ha-appliance-binder",
   "tieskuh/veloretti-ble-ha",
   "Tiimber/ha-smhi-odp",
   "tijsverkoyen/HomeAssistant-FusionSolar",
