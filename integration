@@ -3081,6 +3081,7 @@
   "JohNan/homeassistant-homevolt-local",
   "JohNan/homeassistant-wellbeing",
   "johnbr/ha-ffl-yahoo",
+  "johnbr/ha-hostvane",
   "johnbr/ha-protect-media-viewer",
   "johnbr/ha-tesla-drive-tracker",
   "johnbr/ha-tesla-fleet-telemetry",
