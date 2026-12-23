@@ -1268,6 +1268,7 @@
   "custom-components/weatheralerts",
   "custom-components/youtube",
   "custom-components/zaptec",
+  "cutstone/stromvagten-homeassistant",
   "cvele/playnite_web_mqtt",
   "cvl01/ha-ovo-charge",
   "cx3Y/sunlogin",
