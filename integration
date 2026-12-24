@@ -984,6 +984,7 @@
   "ccsliinc/ha-smart-lock-manager",
   "ccsliinc/ha-smart-sprinkler-control",
   "cddu33/ha-action_control",
+  "cddu33/ha-suitcase-list",
   "cdmicacc/delta-voiceiq-2.0-ha",
   "cdnninja/yoto_ha",
   "Cebbas/smart_pump_scheduler",
