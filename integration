@@ -1926,6 +1926,7 @@
   "eseverson/hass-balena",
   "eseverson/hass-event-simulator",
   "eseverson/hass-integration-pins",
+  "espressif/esp_weaver",
   "espruino/homeassistant-espruino",
   "etiennec78/ha-artemis-rgb",
   "etiennec78/ha-celcat",
