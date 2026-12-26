@@ -958,6 +958,7 @@
   "carohauta/oma-helen-ha-integration",
   "caronc/ha-ultrasync",
   "casdr/ha-climateconnect",
+  "casdr/ha-flashback",
   "casdr/ha-mijnted",
   "casungo/osservaprezzi-carburanti-ha",
   "cataseven/Binance-Wallet-Integration-Home-Assistant",
