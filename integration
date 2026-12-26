@@ -5637,6 +5637,7 @@
   "SmartLedMessenger/ha-smart-led-messenger",
   "smartmannheim/smartmannheim",
   "smartpricing/homeassistant-smartpms",
+  "smartqasa/pico-link",
   "SmartServicePL/worx_vision_cloud_plus_github",
   "SmartyVan/hass-geolocator",
   "smck83/ha-connectmypool",
