@@ -6139,6 +6139,7 @@
   "tjorim/ha-mygrid-modbus",
   "tjorim/ha-mygrid-voltbridge",
   "TJPoorman/home_maintenance",
+  "tjuuljensen/ha-garmin-menu",
   "tkaspersNL/homeassistant-homewizard-realtime-push",
   "tlskinneriv/awnet_local",
   "tmenguy/ha-hydropolis-valbonne",
