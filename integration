@@ -2955,6 +2955,7 @@
   "jelle2503/noorhub-ha",
   "jellespijker/home-assistant-ultimaker",
   "Jellyfin-PG/JellyEmu-HomeAssistant-Plugin",
+  "jelmer/homeassistant-doorstep",
   "jelmer/homeassistant-intervalsicu",
   "jelmer/homeassistant-switch2",
   "jelmer/homeassistant-thameswater",
