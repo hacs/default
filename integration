@@ -1086,6 +1086,7 @@
   "Chuffnugget/volcano_integration",
   "ciaran-png/ha-amazfit-helio-ble",
   "ciaran-png/ha-dewalt-toolconnect",
+  "ciaran-png/ha-eufy-smarttrack-ble",
   "ciaran-png/ha-milwaukee-onekey",
   "ciaran-png/ha-quip-ble",
   "CircuitSetup/CircuitSetup-Energy-Analyzer",
