@@ -1071,6 +1071,7 @@
   "christofpichler/ha-solar-load-controller",
   "ChristophBellmann/ha-radar-occupancy",
   "ChristopherJacob/ha-countrymod-ac",
+  "ChristophKomenda/bitcoin-node-monitor",
   "ChristophKomenda/bitcoin-pi-node",
   "ChristophKomenda/infrastructure-ha-monitor",
   "ChristophKomenda/infrastructure-noc",
