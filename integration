@@ -5928,6 +5928,7 @@
   "syssi/xiaomi_raw",
   "syssi/xiaomiplug",
   "systemedomotiqueresilient/ha-entity-brief",
+  "systemedomotiqueresilient/ha-outdoor-brief",
   "systemedomotiqueresilient/ha-partition-map",
   "systemedomotiqueresilient/ha-sentinel-report",
   "Sythos/Classeviva-Dashboard",
