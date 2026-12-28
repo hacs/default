@@ -5036,6 +5036,7 @@
   "prusuino/ha_swiss_solar_reference_price",
   "prusuino/ha_swiss_transport",
   "prusuino/ha_swiss_waters",
+  "prusuino/ha_swiss_webcams",
   "prusuino/ha_venus_surplus_control",
   "PrzemekZA/HeatmiLocal",
   "Przemko92/chery-ha-integration",
