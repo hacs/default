@@ -4332,6 +4332,7 @@
   "mutilator/Clockwork",
   "mutilator/homeassistant-ihealth-ble",
   "mutilator/homeassistant-iqua-softener",
+  "mutilator/homeassistant-wellue-bpw1",
   "mutilator/homeassistant-zone-label-trigger",
   "mutlutekir/ha-vestel-toshiba-tv",
   "mutlutekir/mgm-weather",
