@@ -1065,6 +1065,7 @@
   "ChristophBellmann/ha-radar-occupancy",
   "ChristopherJacob/ha-countrymod-ac",
   "ChristophKomenda/bitcoin-pi-node",
+  "ChristophKomenda/infrastructure-ha-monitor",
   "ChristophKomenda/infrastructure-noc",
   "ChristophKomenda/linux-dnat-bridge",
   "ChristophKomenda/pironman5-homeassistant-container",
