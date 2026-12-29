@@ -43,6 +43,7 @@
   "agentgonzo/homeassistant-fermentation-tracker",
   "airox2001/pellet-stove-card",
   "airox2001/samsung-ac-card",
+  "airox2001/vmc-card",
   "akhtar-waseem/lovelace-datetime-picker-card",
   "akoonet-homeassistant/Fuel-Map-Card",
   "al1505/ALs-Homeassitant-Energiebilanz-Card",
