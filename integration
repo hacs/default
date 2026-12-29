@@ -1125,6 +1125,7 @@
   "ciaran-png/ha-eufy-smarttrack-ble",
   "ciaran-png/ha-milwaukee-onekey",
   "ciaran-png/ha-quip-ble",
+  "ciaran-png/ha-whoop-ble",
   "cichowlasp/rtsp-camera-integration",
   "CircuitSetup/CircuitSetup-Energy-Analyzer",
   "ciscouf-ops/ha-yeedi",
