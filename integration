@@ -4256,6 +4256,7 @@
   "meszimark/ha-ulanzi-light",
   "metaathron/ha-bitfield",
   "metaathron/ha-globalping",
+  "metaathron/ha-npmplus",
   "metaathron/ha-speedtest-tracker",
   "metaljay/ha-texecom",
   "metbril/home-assistant-brandstofprijzen",
