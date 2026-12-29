@@ -2217,6 +2217,7 @@
   "funkadelic/ha-acwd",
   "funkadelic/ha-delta-m-series",
   "funkadelic/ha-gutcheck",
+  "funkadelic/ha-leafstream",
   "funkadelic/ha-rainpoint",
   "furth3st/ha-danalock-cloud",
   "fustom/ariston-remotethermo-home-assistant-v3",
