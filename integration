@@ -6091,6 +6091,7 @@
   "systemedomotiqueresilient/ha-entity-brief",
   "systemedomotiqueresilient/ha-outdoor-brief",
   "systemedomotiqueresilient/ha-partition-map",
+  "systemedomotiqueresilient/ha-plug-ledger",
   "systemedomotiqueresilient/ha-sentinel-report",
   "systemedomotiqueresilient/ha-shift-ledger",
   "Sythos/Classeviva-Dashboard",
