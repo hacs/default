@@ -4250,6 +4250,7 @@
   "Meross-Tech/meross_rpc",
   "meshtastic/home-assistant",
   "meszimark/ha-ulanzi-light",
+  "metaathron/ha-bitfield",
   "metaathron/ha-globalping",
   "metaljay/ha-texecom",
   "metbril/home-assistant-brandstofprijzen",
