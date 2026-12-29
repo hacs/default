@@ -6321,6 +6321,7 @@
   "syssi/xiaomi_fan",
   "syssi/xiaomi_raw",
   "syssi/xiaomiplug",
+  "systemedomotiqueresilient/ha-battery-brief",
   "systemedomotiqueresilient/ha-device-passport",
   "systemedomotiqueresilient/ha-entity-brief",
   "systemedomotiqueresilient/ha-outdoor-brief",
