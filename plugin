@@ -605,6 +605,7 @@
   "jdeixi/ha-byd-hvs-hvm-logger",
   "jeakob/E-Ink-Weather-Card",
   "jebeke65/config-wrapper-card",
+  "jeffjensen/ha-precipitation-card",
   "jello1974/electrical-panel-card",
   "jeremywillans/lovelace-roomba-vacuum-card",
   "jesmak/climate-overview-card",
