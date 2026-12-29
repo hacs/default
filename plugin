@@ -463,6 +463,7 @@
   "gold01pt/ha-connectlife-fridge-card",
   "gold01pt/ha-hon-dishwasher-card",
   "goto-one/ha-fuel-price-monitor-card",  
+  "goto-one/ha-heating-curve-monitor-card",
   "GpsM2/flightradar24-splitflap-card",
   "gratak/solar-flow-card",
   "grigorii-horos/ha-plugins",
