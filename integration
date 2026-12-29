@@ -4258,6 +4258,7 @@
   "metaathron/ha-globalping",
   "metaathron/ha-npmplus",
   "metaathron/ha-speedtest-tracker",
+  "metaathron/ha-wgeasy",
   "metaljay/ha-texecom",
   "metbril/home-assistant-brandstofprijzen",
   "Meteoveo/ha-meteoveo",
