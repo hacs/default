@@ -4251,6 +4251,7 @@
   "meshtastic/home-assistant",
   "meszimark/ha-ulanzi-light",
   "metaathron/ha-globalping",
+  "metaathron/ha-watchtower",
   "metaljay/ha-texecom",
   "metbril/home-assistant-brandstofprijzen",
   "Meteoveo/ha-meteoveo",
