@@ -580,6 +580,7 @@
   "avidoni/hass-flatastic",
   "avishorp/sync_group",
   "avlemos/dobiss",
+  "avlemos/waterinfo_sensor",
   "avramirseishell/weather-glass",
   "avrillica/nsp_energy",
   "awcab/ha-firebuilt",
