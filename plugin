@@ -645,6 +645,7 @@
   "jesmak/mower-status-card",
   "jesmak/power-consumers-card",
   "jesmak/room-lights-card",
+  "jesmak/rotating-card",
   "jesmak/sensor-chart-card",
   "jesmak/state-time-card",
   "jesmak/steam-card-compact",
