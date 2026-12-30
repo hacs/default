@@ -971,6 +971,7 @@
   "mathieudutour/psychrochart-home-assistant",
   "MathisAlepis/lovelace-tam-card",
   "mathoudebine/homeassistant-browser-control-card",
+  "matthiasnattke/dns-blocker-card",
   "matthiasnattke/fritzbox-call-card",
   "matthiasnattke/fritzdect-thermostat-card",
   "matthiasnattke/nina-warning-card",
