@@ -3196,6 +3196,7 @@
   "jesmak/fingrid",
   "jesmak/finnish_airspace",
   "jesmak/fmi",
+  "jesmak/notification_light",
   "jesmak/resmed_myair_sleep",
   "jesmak/syke_hydrology",
   "jesmak/thl",
