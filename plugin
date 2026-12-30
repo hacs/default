@@ -635,6 +635,7 @@
   "jesmak/sensor-chart-card",
   "jesmak/state-time-card",
   "jesmak/steam-card-compact",
+  "jesmak/thermostat-control-card",
   "jesmak/updates-card",
   "jesmak/wud-queue-card",
   "jfk84/cartes-flex-home-assistant",
