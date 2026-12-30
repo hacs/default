@@ -1924,6 +1924,7 @@
   "egordanilenko/ha-voyah-ru",
   "ehn/ha-liebherr-modbus",
   "ehn/ha-sabiana-modbus",
+  "ehnid/swiss-dynamic-tariffs",
   "EHoglid/hass-vasttrafik",
   "eHomeLabs/NodOcean-for-HA",
   "Ehrenholm/ha-trafiklab-vehicles",
