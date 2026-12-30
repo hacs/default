@@ -1596,6 +1596,7 @@
   "definitio/ha-rhvoice",
   "definitio/ha-sox",
   "Degederon/GlassDualGauges",
+  "Degederon/GlassMessageBoard",
   "Degederon/GlassTaskBoard",
   "Degederon/grand-marquee",
   "Degederon/NavStudio",
