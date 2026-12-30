@@ -487,6 +487,7 @@
   "goto-one/ha-fuel-price-monitor-card",  
   "goto-one/ha-heating-curve-monitor-card",
   "goto-one/ha-heating-topology-card",
+  "goto-one/ha-room-temp-humidity-card",
   "GpsM2/flightradar24-splitflap-card",
   "gratak/solar-flow-card",
   "grigorii-horos/ha-plugins",
