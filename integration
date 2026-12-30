@@ -6859,6 +6859,7 @@
   "Videobarista/barco-projector-ha",
   "Videobarista/blackmagic-atem-ha",
   "Videobarista/blackmagic-camera-ha",
+  "Videobarista/blackmagic-hyperdeck-ha",
   "Videobarista/nec-cinema-projector-ha",
   "VierNeunStein/ha-leapmotor-cloud",
   "VierNeunStein/ha-sungrow-lan",
