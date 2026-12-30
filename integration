@@ -5549,6 +5549,7 @@
   "rgerbranda/rbfa",
   "rgerr/hass-whatsgps",
   "rgitha/aer_smartmatic",
+  "rgitha/ha-pinetime",
   "rgitha/ha-selec-em",
   "Rhaiderr/homeassistant-cloudflare-ip-sync",
   "rhanekom/hass-qwikswitch-api",
