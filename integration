@@ -213,6 +213,7 @@
   "alarmatwork/ha-heat-flex",
   "ALArvi019/moderntides",
   "alatas/ha-rtsp-motion",
+  "alawresz/climate_orchestrator",
   "albaintor/homeassistant_electrolux_status",
   "Albatros2/ha-teufel-motiv",
   "albert-canfield/ble_button",
