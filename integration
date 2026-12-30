@@ -3363,6 +3363,7 @@
   "jonkristian/wasteplan_trv",
   "jonny190/ha-broadcast-body-scale",
   "jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration",
+  "jonnybergdahl/HomeAssistant_Discord_Live_Integration",
   "jonnybergdahl/HomeAssistant_Growcube_Integration",
   "jonnybergdahl/HomeAssistant_Krogoco_Integration",
   "jonnybergdahl/HomeAssistant_NewsbinPro_Integration",
