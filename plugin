@@ -643,6 +643,7 @@
   "jesmak/map-feed-card",
   "jesmak/map-timeline-card",
   "jesmak/mower-status-card",
+  "jesmak/network-devices-card",
   "jesmak/power-consumers-card",
   "jesmak/room-lights-card",
   "jesmak/sensor-chart-card",
