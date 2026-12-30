@@ -6919,6 +6919,7 @@
   "Videobarista/blackmagic-camera-ha",
   "Videobarista/blackmagic-hyperdeck-ha",
   "Videobarista/denon-dn500bd-ha",
+  "Videobarista/dolby-cp750-ha",
   "Videobarista/nec-cinema-projector-ha",
   "Videobarista/teltonika-ntp-ha",
   "VierNeunStein/ha-leapmotor-cloud",
