@@ -474,6 +474,7 @@
   "Aohzan/ecodevices",
   "Aohzan/hass-polar",
   "Aohzan/hass-prixcarburant",
+  "Aohzan/hass-tplink-easysmartswitch",
   "Aohzan/ipx800",
   "Aohzan/ipx800v5",
   "APERAssociation/ha-aper-hems",
