@@ -2134,6 +2134,7 @@
   "faanskit/ha-esolar",
   "Fab29-690/ha-shutter-captain",
   "Fab29-690/heating-captain",
+  "FabianGabor/ha-idokep-hu",
   "FabianHardt/ha-varta-pulse-neo",
   "FabianWeyerstall/ha-haushaltsbuch",
   "fabilau/hass_smart_offset_thermostat",
