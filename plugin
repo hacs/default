@@ -880,6 +880,7 @@
   "lyonsad/fireboard-card",
   "M-Rapske/bosch-smart-home-climate-card",
   "M-Rapske/bosch-smart-home-zigbee-topology-card",
+  "M-Rapske/ecowitt-station-card",
   "M-Rapske/fb-cards",
   "m3m0rex/ha_smartdiscounts-card",
   "m3tac0de/sofabaton-virtual-remote",
