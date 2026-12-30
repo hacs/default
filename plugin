@@ -639,6 +639,7 @@
   "jesmak/electricity-meter-card",
   "jesmak/feeds-card",
   "jesmak/github-repos-card",
+  "jesmak/hosts-overview-card",
   "jesmak/lists-card",
   "jesmak/map-feed-card",
   "jesmak/map-timeline-card",
