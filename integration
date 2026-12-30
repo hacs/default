@@ -5345,6 +5345,7 @@
   "py-smart-gardena/hass-gardena-smart-system",
   "pyalarmdotcom/alarmdotcom",
   "Pyhass/Hive-Custom-Component",
+  "Pylypp/ha-generator-monitor",
   "pypolestar/polestar_api",
   "Pyrdon/ha-log-manager",
   "pyrech/homewizard_cloud_watermeter",
