@@ -3706,6 +3706,7 @@
   "krozgrov/ha-nest-yale-integration",
   "krozgrov/ha-omlet-integration",
   "kryptt/ha-zitadel-bridge",
+  "ksandig/hass-gas-calorific-value",
   "ksandig/hass-ledvance",
   "ksanislo/honda_generator",
   "ksanislo/senso4s_ble",
