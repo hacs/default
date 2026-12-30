@@ -522,6 +522,7 @@
   "artech-lab/ha-bed-sleep-score",
   "artech-lab/ha-daily-goals",
   "artech-lab/ha-hazard-analysis",
+  "artepe/open-hvac-marketplace",
   "ArtLogicIKE/frixos-ha-integration",
   "ARtoriouSs/yeelight-cubematrix-ha",
   "arunrajiah/cctvql",
