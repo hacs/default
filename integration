@@ -1963,6 +1963,7 @@
   "eigger/hass-atflee",
   "eigger/hass-ble-esl",
   "eigger/hass-ble-led-sign",
+  "eigger/hass-bluadio",
   "eigger/hass-catprinter",
   "eigger/hass-chirp",
   "eigger/hass-esphome-ota",
