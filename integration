@@ -6967,6 +6967,7 @@
   "Videobarista/blackmagic-camera-ha",
   "Videobarista/blackmagic-hyperdeck-ha",
   "Videobarista/blackmagic-smartview-ha",
+  "Videobarista/blackmagic-teranex-ha",
   "Videobarista/denon-dn500bd-ha",
   "Videobarista/nec-cinema-projector-ha",
   "Videobarista/teltonika-ntp-ha",
