@@ -3873,6 +3873,7 @@
   "lewei50/ha_iammeter_link",
   "lewei50/ha_iammeter_modbus",
   "Lex-campbell/centsys_remote",
+  "lfactory/ha-openvpn-monitor",
   "lfavole/ha-algopattern",
   "lg-heatpump/lg_heatpump",
   "lgladdy/ha-octopus-charge",
