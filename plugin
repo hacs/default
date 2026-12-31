@@ -658,6 +658,7 @@
   "jesmak/map-timeline-card",
   "jesmak/mower-status-card",
   "jesmak/network-devices-card",
+  "jesmak/people-cards",
   "jesmak/power-consumers-card",
   "jesmak/room-lights-card",
   "jesmak/rotating-card",
