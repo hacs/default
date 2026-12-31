@@ -3246,6 +3246,7 @@
   "jesmak/fmi",
   "jesmak/notification_light",
   "jesmak/resmed_myair_sleep",
+  "jesmak/run_cycle_planner",
   "jesmak/syke_hydrology",
   "jesmak/thl",
   "jesmak/utility_cost_tracker",
