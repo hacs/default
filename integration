@@ -3960,6 +3960,7 @@
   "ljmerza/utilities_email_tracker",
   "ljmerza/zwave-multicast-group",
   "ljschmitt/hass-anycubic_cloud_v3",
+  "ljschmitt/hass-serverpulse",
   "LJspice/PGE-Pricing-HASS",
   "lloydw/hass-spanet",
   "lmt-lv/lmt-iot-ha-integration",
