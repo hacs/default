@@ -7050,6 +7050,7 @@
   "Videobarista/blackmagic-teranex-ha",
   "Videobarista/denon-dn500bd-ha",
   "Videobarista/nec-cinema-projector-ha",
+  "Videobarista/tascam-bdmp4k-ha",
   "Videobarista/teltonika-ntp-ha",
   "VierNeunStein/ha-leapmotor-cloud",
   "VierNeunStein/ha-sungrow-lan",
