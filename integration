@@ -496,6 +496,7 @@
   "aqualx/eduvulcan-ha",
   "aradlein/hass-agent-llm",
   "arator68/fritzbox-network-insight",
+  "arator68/nginx-proxy-insight",
   "Arborae/ha-d2ha",
   "Archef2000/homeassistant-upsplus",
   "Archonw/dynaframe-homeassistant",
