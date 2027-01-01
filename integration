@@ -3333,6 +3333,7 @@
   "jkaberg/hass-vigilo",
   "jkaberg/hass-whosthere",
   "jkaberg/hass-zte-kids",
+  "JKamyk13/philips_ac2889_http",
   "jl0906/BackupCheckup",
   "jlvcm/ha-actualbudget",
   "jmacri01/homeassistant-custom-components-catholic-calendar",
