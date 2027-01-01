@@ -3274,6 +3274,7 @@
   "Jeromearsene/nanoleaf-remote-HA",
   "jeromelefeuvre/ha-disk-usage-explorer",
   "jerrit/ha-base-power",
+  "jerrit/ha-tincan",
   "jertech/verdi-ha",
   "jerzik/poda-data",
   "jesmak/adsb_live",
