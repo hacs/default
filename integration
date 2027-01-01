@@ -338,6 +338,7 @@
   "alves-dev/ha-reminder",
   "alwilton/ha-fanimation-bt-3speed",
   "amalak-dev/ha-iddero-integration",
+  "amaroq74/hass-aprs-send",
   "amaroq74/hass-gridtracker",
   "amaroq74/hass-psk-reporter",
   "amaroq74/hass-satpasses",
