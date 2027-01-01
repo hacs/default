@@ -1072,6 +1072,7 @@
   "cbetz/ratebook-homeassistant",
   "cbource/anker-solix-x1-modbus",
   "cbrandlehner/marstek-power-meter",
+  "ccamel/ha-v3x",
   "cchip201/homeassistant-python-tuning",
   "cchip201/pikvm-control-homeassistant",
   "ccpk1/AP_PoolSync",
