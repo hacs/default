@@ -5810,6 +5810,7 @@
   "rorygallagher2024/ha-powerni-ble",
   "rosch100/fritzbox-vpn",
   "rosch100/ha-powerchute",
+  "rosch100/ha-powermaster",
   "rosch100/ha-viewpower",
   "rosenkolev/home-assistant-docker-integration",
   "rosenkolev/home-assistant-gpio-integration",
