@@ -2030,6 +2030,7 @@
   "Elecway001/home-assistant-elecway",
   "ElektroBeckhoff/ha-twincat-iot-communicator",
   "elenium3/ha-triki",
+  "elgranat/ha-bluetti-lan",
   "eliaslecomte/ecopower-dynamic-prices",
   "eliaslecomte/homeassistant-indevolt-modbus",
   "eliaslecomte/homeassistant-sanutal-air",
