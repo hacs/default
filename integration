@@ -7120,6 +7120,7 @@
   "waermewacht/integration",
   "wakefib/ha-thames-water-uk",
   "wakimichidev/ha-panasonic-smartlaundry",
+  "wakimichidev/panasonic-doorphone-connect",
   "wallenium/HA-menstrual-cycle",
   "walllbf/seenzus-mqtt-bridge",
   "wang-chuanhui/chuguan_home",
