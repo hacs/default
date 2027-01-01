@@ -561,6 +561,7 @@
   "homeassistant-extras/whisker",
   "homeassistant-extras/zwave-card-set",
   "horizonteroot/powerweave-card",
+  "horizonteroot/pricetide-card",
   "HRadhi4/Roost-card",
   "hsolgaard/zha-bindings-manager",
   "htpchome/FrigateViewCard",
