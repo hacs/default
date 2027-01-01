@@ -3277,6 +3277,7 @@
   "jesmak/fmi",
   "jesmak/notification_light",
   "jesmak/panasonic_infrared",
+  "jesmak/price_limit_control",
   "jesmak/resmed_myair_sleep",
   "jesmak/syke_hydrology",
   "jesmak/thl",
