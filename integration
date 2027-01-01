@@ -3459,6 +3459,7 @@
   "jonnybergdahl/HomeAssistant_Dhcp_Monitor_Integration",
   "jonnybergdahl/HomeAssistant_Discord_Live_Integration",
   "jonnybergdahl/HomeAssistant_Growcube_Integration",
+  "jonnybergdahl/HomeAssistant_Husdata_H66_Modbus_Integration",
   "jonnybergdahl/HomeAssistant_Krogoco_Integration",
   "jonnybergdahl/HomeAssistant_NewsbinPro_Integration",
   "jonnybergdahl/HomeAssistant_UM_SmartUsbHub_Integration",
