@@ -405,6 +405,7 @@
   "ezand/lovelace-posten-card",
   "f17mkx/everyday-light-card",
   "F30onAir/ha-camper-card",
+  "F30onAir/ha-zigbee-path-card",
   "fabel-smith/stundenplan-card",
   "fabioscarparo/bosch-homeconnect-cards",
   "fabioscarparo/cielo-weather-card",
