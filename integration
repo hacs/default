@@ -5498,6 +5498,7 @@
   "r3mcos3/recorder-studio",
   "R7lab/ha-geo-guard",
   "R7lab/ha-pqc-guard",
+  "R7lab/ha-rainport-radio",
   "R91g/arotherm-genia-ebusd",
   "raaaimund/ha-unifi-switch-ports",
   "rabits/ha-ef-ble",
