@@ -1076,6 +1076,7 @@
   "ccpk1/firewalla-local-ha",
   "ccsliinc/ha-smart-lock-manager",
   "ccsliinc/ha-smart-sprinkler-control",
+  "ccxdomo/ha-feelloo",
   "cddu33/ha-action_control",
   "cdmicacc/delta-voiceiq-2.0-ha",
   "cdnninja/yoto_ha",
