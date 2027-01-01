@@ -6034,6 +6034,7 @@
   "self-labs/controlart",
   "self-labs/tasmota-ir",
   "selvakk2k/ha-bldc-fan-ir",
+  "selvakk2k/ha-panasonic-ac-in",
   "semichcsc-byte/broadlink-commands",
   "Semir333/meross_boiler_sync",
   "senalse/ha-alphaess-modbus",
