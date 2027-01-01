@@ -3661,6 +3661,7 @@
   "kedube/ha-norman",
   "kedube/ha-sailcast",
   "kedube/ha-satellite-spotter",
+  "kedube/ha-wine-cellar-manager",
   "keesmod/ha-eufy-cam",
   "keesmod/ha-rad-hw",
   "kegelmeier/ha-opus-greennet",
