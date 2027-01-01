@@ -516,6 +516,7 @@
   "arkane-systems/notify_mqtt",
   "armellarcier/ha-chauffage",
   "armellarcier/ha-volume-small-step",
+  "ArnaudFeld/ha-sidebar-manager",
   "ArnavVarshney/ha-waaree-solar",
   "ArnavVarshney/ha-xiaomi-live-map",
   "arnoudkooi/ha-hid-usbrelay",
