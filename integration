@@ -6084,6 +6084,7 @@
   "sfstar/hass-victron",
   "sftgunner/edinplus-integration",
   "sftgunner/heatmiseredge-integration",
+  "sftgunner/mitsubishi-ae200-integration",
   "sftsk/ha-boneco-smart",
   "sftsk/ha-dashy",
   "SG-Charlie/Simple-Weight-Tracker",
