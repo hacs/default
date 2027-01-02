@@ -4102,6 +4102,7 @@
   "MacSiem/ha-sentence-manager",
   "MacSiem/ha-tools-email-integration",
   "MacSiem/ha-vacuum-water-monitor",
+  "macuistin/givenergy_inverter_manager",
   "macuistin/ha-utility-tariffs",
   "macuistin/ha-waterlevels",
   "macxq/foxess-ha",
