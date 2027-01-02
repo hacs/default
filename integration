@@ -156,6 +156,7 @@
   "Aggro600/ESPHomeRemote",
   "Aggro600/ESPHomeZ906",
   "Aggro600/SwitchBot-Keypad-Manager",
+  "aghulas/ha-grdf",
   "aghulas/ha-tuya-pilot-wire",
   "agittins/bermuda",
   "agrestbobo/ha-alarm-gov-pl",
