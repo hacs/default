@@ -4454,6 +4454,7 @@
   "MeshCentral-org/ha-meshcentral",
   "meshtastic/home-assistant",
   "meszimark/ha-ulanzi-light",
+  "metaathron/ha-authelia-manager",
   "metaathron/ha-bitfield",
   "metaathron/ha-globalping",
   "metaathron/ha-npmplus",
