@@ -1533,6 +1533,7 @@
   "danwoodsy/autel-maxicharger-ha",
   "danymexi/boxblip-home-assistant",
   "daredoole/GameLedger",
+  "daredoole/ha-tplink-local",
   "daredoole/PatchPanel",
   "daredoole/RoomCall",
   "darek-margas/ha-pvoutput-uploader",
