@@ -6791,6 +6791,7 @@
   "timosec/BeWave",
   "Timothee-Rolland/ha-engie-particuliers",
   "timoverwoest/ha-grib-weather-overlay",
+  "timoverwoest/ha_nmea2000_chart",
   "TimSoethout/goodwe-sems-home-assistant",
   "timstallmann/home-assistant-wevolor",
   "tinkerborg/homeassistant-invisoutlet",
