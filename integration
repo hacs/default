@@ -4456,6 +4456,7 @@
   "meszimark/ha-ulanzi-light",
   "metaathron/ha-bitfield",
   "metaathron/ha-globalping",
+  "metaathron/ha-localtuya-buttons",
   "metaathron/ha-npmplus",
   "metaathron/ha-speedtest-tracker",
   "metaathron/ha-watchtower",
