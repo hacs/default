@@ -6327,6 +6327,7 @@
   "solars-systems/solars-systems-ha",
   "solars-systems/tcl_heat_pump",
   "solarssk/ztm_warsaw",
+  "solectrus/ha-integration",
   "solentlabs/cable_modem_monitor",
   "solentlabs/internet_health_monitor",
   "solideus/Ingeteam-iss-homeassistant",
